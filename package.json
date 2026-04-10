@@ -31,7 +31,7 @@
   "homepage": "https://github.com/maikonweber/qubitsim",
   "dependencies": {
     "complex.js": "^2.1.1",
-    "mathjs": "^11.8.0"
+    "mathjs": "^15.2.0"
   },
   "devDependencies": {
     "@babel/cli": "^7.21.5",
